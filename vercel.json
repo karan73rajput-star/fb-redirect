@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "routes": [
+    {
+      "src": "/(.*)",
+      "headers": {
+        "Referer": "https://lm.facebook.com/",
+        "X-Referrer-Policy": "unsafe-url"
+      },
+      "dest": "https://brioos.trk2afse.com/click?pid=2&offer_id=73"
+    }
+  ]
+}
